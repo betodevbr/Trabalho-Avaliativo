@@ -1,0 +1,131 @@
+#titulo1 {
+    font-size: 60px;
+    text-align: center;
+}
+#titulo2 {
+    text-align: center;
+}
+#subtitulo {
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+.texto {
+    text-align: justify;
+}
+/* Design de texto */
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+/* Ajuste da flexibilidade do conteúdo */
+.GuitarristaSolos {
+    width: 230px;
+    color: white;
+    background-color: black;
+    border: 5px solid red;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+.GuitarristaSolos:hover {
+    background-color: red;
+    border: 5px solid black;
+    transform: scale(1.1);
+}
+.GuitarristaBase {
+    width: 230px;
+    color: white;
+    background-color: black;
+    border: 5px solid red;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+.GuitarristaBase:hover {
+    background-color: red;
+    border: 5px solid black;
+    transform: scale(1.1);    
+}
+.Vocalista {
+    width: 230px;
+    color: white;
+    background-color: black;
+    border: 5px solid red;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+.Vocalista:hover {
+    background-color: red;
+    border: 5px solid black;
+    transform: scale(1.1);
+}
+.Baterista {
+    width: 230px;
+    color: white;
+    background-color: black;
+    border: 5px solid red;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+.Baterista:hover {
+    background-color: red;
+    border: 5px solid black;
+    transform: scale(1.1);
+}
+.Baixista {
+    width: 230px;
+    color: white;
+    background-color: black;
+    border: 5px solid red;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+.Baixista:hover {
+    background-color: red;
+    border: 5px solid black;
+    transform: scale(1.1);
+}
+/* Aparência dos elementos */
+
+@media (max-width: 1270px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .GuitarristaBase {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    .GuitarristaSolos {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    .Vocalista {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    .Baterista {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    .Baixista {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    /* Ajuste da posição */
+}
